@@ -36,17 +36,21 @@
 - Introduce a concept before using it, and present a problem before the solution that addresses it. A term, symbol, or claim that appears before its definition breaks the chain.
 - State the point first, then explain it. Plain, direct statements beat indirect constructions. Cut any clause that repeats an earlier point or adds nothing to the argument.
 - A reader should understand each sentence on the first pass. Fix grammar errors and wrong word choices, and replace any wording whose intended meaning is not the obvious reading.
+- Keep pronoun reference stable. In a long sentence, a pronoun should point to the same antecedent throughout, and the grammatical subject should not change without an explicit noun.
 - Any reader with no background in the topic should follow the whole argument from the text alone. When a competent outsider cannot follow a passage, the passage is unclear, and its length or sophistication does not excuse it.
 - Keep the text, figures, and tables consistent. Numbers, names, symbols, units, and trends reported in the prose must match what the figures and tables show.
 
 ## Writing and Wording
 
 - Avoid overly long sentences. Use fewer complex sentences, and avoid chaining more than three clauses. If a sentence is too long, split it into shorter sentences while preserving smooth transitions.
+- Avoid multi-level subordinate clauses and parenthetical insertions. When a sentence needs more than one level of embedding, restructure it into separate sentences.
+- Vary sentence length and structure. A paragraph in which every sentence has a similar length reads as monotonous and unnatural. Mix short sentences with longer ones so the prose has a natural rhythm.
 - Avoid vague modifiers, especially words such as "may" and "usually." Use simple sentences to express the intended meaning directly.
 - Use fewer `-ing` forms, and avoid perfect tenses.
 - Use "we" less often. Use passive voice when it helps emphasize the paper's main subject.
 - Keep terminology consistent throughout the paper.
-- Revise sentences that are grammatically correct but not idiomatic or clear.
+- Use each word in its most common part of speech. When a verb also has an uncommon noun sense, use the word only as a verb in the paper. A less common usage is acceptable when it is standard and expresses the meaning more precisely than any alternative.
+- Revise sentences that are grammatically correct but not idiomatic or clear. Write from a native English speaker's perspective, choose the construction a fluent writer would produce, and keep the paper easy to read and understand.
 - Use formal, written academic wording. Avoid colloquial expressions, conversational phrasing, and informal contractions.
 - Avoid stacking more than three nouns. When necessary, use prepositions such as "of" and "for" to split noun phrases.
 - Countable nouns should either take an article such as "a" or appear in plural form.
